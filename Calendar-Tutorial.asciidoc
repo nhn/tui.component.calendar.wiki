@@ -23,7 +23,7 @@
 | yearTitleFormat | A year date format(yyyy | yy) |
 | monthTitleFormat | A month date format(mm | m) |
 | monthTitles | A month titles ['Jan', 'Fab', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] |
-| dayTitles | A day title ['Sun', 'Mon', 'Tus', 'Wed', 'Thu', 'Fri', 'Sat'] |
+| dayTitles | A day title ['Sun', 'Mon', 'Tus', 'Wed', 'Thu', 'Fri', 'Sat']|
 
 
 * Template for calendar
