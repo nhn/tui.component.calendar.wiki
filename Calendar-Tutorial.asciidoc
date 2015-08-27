@@ -13,7 +13,7 @@
 * You can create calendar with next options
 
 | Name | Feature |
-| ---- | ------- |
+|----|-------|
 | element | A root element |
 | classPrefix | A prefix for calendar structure |
 | year | A init year for calendar(default value is this year) |
