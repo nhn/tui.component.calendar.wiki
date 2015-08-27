@@ -12,7 +12,7 @@
 
 * You can create calendar with next options
 
-|Name|Feature|
+| Name | Feature |
 |-------|-------|
 | element | A root element |
 | classPrefix | A prefix for calendar structure |
