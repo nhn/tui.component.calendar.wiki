@@ -20,8 +20,8 @@
 | month | A init month for calendar(default value is this month) |
 | titleFormat | A title format(yyyy-mm-dd) |
 | todayFormat | A today format(yyyy-mm-dd) |
-| yearTitleFormat | A year date format(yyyy | yy) |
-| monthTitleFormat | A month date format(mm | m) |
+| yearTitleFormat | A year date format(yyyy or yy) |
+| monthTitleFormat | A month date format(mm or m) |
 | monthTitles | A month titles ['Jan', 'Fab', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] |
 | dayTitles | A day title ['Sun', 'Mon', 'Tus', 'Wed', 'Thu', 'Fri', 'Sat']|
 
