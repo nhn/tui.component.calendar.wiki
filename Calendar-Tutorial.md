@@ -71,13 +71,13 @@
 *  You can create calendar with next code.
 
 ```javascript
-var calendar1 = new ne.component.Calendar({
+var calendar1 = new tui.component.Calendar({
     element: '#layer1'
 });
 
 // Or
 
-var calendar2 = new ne.component.Calendar('#layer1');
+var calendar2 = new tui.component.Calendar('#layer1');
 ```
 
 * You can create calendar without markup template
@@ -87,14 +87,14 @@ var calendar2 = new ne.component.Calendar('#layer1');
 <div id=layer'></div>
 
 <script>
-    var calendar = new ne.component.Calendar('#layer');
+    var calendar = new tui.component.Calendar('#layer');
 </script>
 ```
 
 
 * Create calendar with options
 ```javascript
-var calendar2 = new ne.component.Calendar({
+var calendar2 = new tui.component.Calendar({
             element: '#layer3',
             classPrefix: 'calendar-',
             titleFormat: 'yyyy-mm',
