@@ -84,7 +84,7 @@ var calendar2 = new tui.component.Calendar('#layer1');
 
 ```html
 <!-- ... -->
-<div id=layer'></div>
+<div id="layer"></div>
 
 <script>
     var calendar = new tui.component.Calendar('#layer');
